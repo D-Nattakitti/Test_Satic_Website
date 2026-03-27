@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "categoryId": "cpu",
+    "name": "CPU Intel Core i5-12400F (2.50GHz)",
+    "price": 4900,
+    "image": "assets/img/product_cpu.webp",
+    "description": "Intel Core i5-12400F 6-Core, 12-Thread Processor for Desktop PCs. Great performance for gaming and multitasking.",
+    "rating": 5,
+    "reviews": 120,
+    "badge": "BEST SELLER"
+  },
+  {
+    "id": 2,
+    "categoryId": "gpu",
+    "name": "VGA ASUS Dual GeForce RTX 4060 Ti White 8GB",
+    "price": 14900,
+    "image": "assets/img/product_gpu.webp",
+    "description": "ASUS Dual GeForce RTX 4060 Ti White Edition offers great cooling and aesthetics for standard and compact builds. NVIDIA DLSS 3 support.",
+    "rating": 5,
+    "reviews": 85,
+    "badge": "NEW"
+  },
+  {
+    "id": 3,
+    "categoryId": "ram",
+    "name": "RAM DDR5(5200) 32GB (16x2) KINGSTON FURY BEAST RGB",
+    "price": 4200,
+    "image": "assets/img/product_ram.webp",
+    "description": "Kingston FURY Beast DDR5 RGB memory module, operating at speeds of up to 5200 MT/s, 32GB total capacity.",
+    "rating": 4.5,
+    "reviews": 210,
+    "badge": "RECOMMENDED"
+  },
+  {
+    "id": 4,
+    "categoryId": "ssd",
+    "name": "SSD 1TB WD Black SN850X",
+    "price": 3800,
+    "image": "assets/img/product_ssd.webp",
+    "description": "WD Black SN850X NVMe SSD offers extreme read and write speeds, ideal for high-end gaming and heavy workloads.",
+    "rating": 5,
+    "reviews": 400,
+    "badge": ""
+  },
+  {
+    "id": 5,
+    "categoryId": "monitor",
+    "name": "MONITOR 24\" LG 24GQ50F-B (VA, HDMI, DP) 165Hz",
+    "price": 3500,
+    "image": "assets/img/product_monitor.webp",
+    "description": "LG 24-inch gaming monitor with 165Hz refresh rate and 1ms MBR for smooth gameplay experiences.",
+    "rating": 4,
+    "reviews": 55,
+    "badge": "SALE"
+  },
+  {
+    "id": 6,
+    "categoryId": "keyboard",
+    "name": "KEYBOARD LOGITECH G PRO X TKL LIGHTSPEED WHITE",
+    "price": 5400,
+    "image": "assets/img/product_keyboard.webp",
+    "description": "Logitech G PRO X TKL Wireless gaming keyboard with fast Lightspeed connection and customizable RGB.",
+    "rating": 4.8,
+    "reviews": 18,
+    "badge": "BEST SELLER"
+  },
+  {
+    "id": 7,
+    "categoryId": "cpu",
+    "name": "CPU AMD Ryzen 5 7600 (3.80GHz)",
+    "price": 6800,
+    "image": "assets/img/product_cpu2.webp",
+    "description": "AMD Ryzen 5 7600 Desktop Processor, based on Zen 4 architecture, offering superb gaming and productivity performance.",
+    "rating": 5,
+    "reviews": 42,
+    "badge": ""
+  },
+  {
+    "id": 8,
+    "categoryId": "gpu",
+    "name": "VGA GIGABYTE GeForce RTX 4070 SUPER WINDFORCE OC 12GB",
+    "price": 24900,
+    "image": "assets/img/product_gpu2.webp",
+    "description": "Gigabyte RTX 4070 Super featuring WINDFORCE cooling system and factory overclocked performance.",
+    "rating": 5,
+    "reviews": 11,
+    "badge": "NEW"
+  }
+]
